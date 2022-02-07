@@ -1,1 +1,0 @@
-MuseHarmony, a Goodreads clone, is a website for users to share what music they're listening to, engage in light discussion, post albums, and spread propaganda.
