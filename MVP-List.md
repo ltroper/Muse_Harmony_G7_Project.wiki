@@ -30,6 +30,6 @@
 - Discussion of both challenges faced and the way the team solved them
 - Code snippets to highlight the best code
 ## 8. Bonus Features
-- Display a list of recent commonly used genres.
+- Display a list of recommended songs (or playlists?).
 - Users can search for other users to view all of their songs.
-- Users can post comments/notes when posting a song.
+- Users can post comments/notes when adding a song.
