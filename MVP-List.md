@@ -6,17 +6,18 @@
 - Logged out users are directed to a page displaying several recent FMuseList.
 ## 2. Hosting on Heroku
 ## 3. FMuseSongs
-- Logged in users can post songs.
-- Logged in users can delete their own songs.
-- All users can view other user's songs.
+- Logged in users can create playlists.
+- Logged in users can add songs to a playlist.
+- Logged in users can remove songs from playlists.
+- All users can view other user's playlists.
 ## 4. FMuseReviews
-- Logged in users can post reviews on songs.
+- Logged in users can post reviews on songs and playlists.
 - Logged in users can edit and delete their own reviews.
-- All users can view reviews on songs.
+- All users can view reviews on songs and playlists.
 ## 5. FMuseLikes
-- Logged in users can like songs and reviews.
-- Logged in users can remove their own like from songs and reviews.
-- All users can see how many users have liked a song or review.
+- Logged in users can like songs, playlists, and reviews.
+- Logged in users can remove their own like from songs, playlists, and reviews.
+- All users can see how many users have liked a song, playlist, or review.
 ## 6. FMuseGenres
 - All users can click on genres to view a list of recent songs that contain that genre.
 ## 7. Production README
