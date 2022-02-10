@@ -1,0 +1,80 @@
+# User Stories
+
+## Users
+
+## Sign Up
+
+- As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
+  - When I'm on the /signup page:
+    - I would like to be able to enter my email, username, and preferred password on a clearly laid out form.
+    - I would like the website to log me in upon successful completion of the sign-up form.
+        - So that I can seamlessly access the site's functionality
+  - When I enter invalid data on the sign-up form:
+    - I would like the website to inform me of the validations I failed to pass, and repopulate the form 
+      with my valid entries (except my password).
+        - So that I can try again without needing to refill forms I entered valid data into.
+
+## Log in
+
+- As a registered and unauthorized user, I want to be able to log in to the website via a log-in form.
+  - When I'm on the /login page:
+    - I would like to be able to enter my email and password on a clearly laid out form.
+    - I would like the website to log me in upon successful completion of the lob-up form.
+        - So that I can seamlessly access the site's functionality.
+  - When I enter invalid data on the log-up form:
+    - I would like the website to inform me of the validations I failed to pass, and repopulate the form with 
+      my valid entries (except my password).
+        - So that I can try again without needing to refill forms I entered valid data into.
+
+## Demo User
+
+- As an unregistered and unauthorized user, I would like an easy to find and clear button on both the /signup 
+  and /login pages to allow me to visit the site as a guest without signing up or logging in.
+  - When I'm on either the /signup or /login pages:
+    - I can click on a Demo User button to log me in and allow me access as a normal user.
+        - So that I can test the site's features and functionality without needing to stop and enter 
+          credentials.
+
+## Log Out
+
+- As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
+  - While on any page of the site:
+    - I can log out of my account and be redirected to the home page displaying recently reviewed songs.
+        - So that I can easily log out to keep my information secure.
+
+## Song Reviews
+
+## Create Song Reviews
+
+- As a logged in, I want to be able to post song reviews.
+  - When I'm on the /songs/:songId page:
+    - I can write and submit a new review.
+      - So that I can share my thoughts with others.
+
+## Viewing Song Reviews
+
+- As a logged in or logged out user, I want to be able to view the most recent reviews of a particular song.
+  - When I'm on the /songs/:songId page:
+    - I can view the five most recently posted song reviews
+      - So that I can read and interact with the thoughts of my peers.
+
+## Viewing Songs
+
+- As a logged in or logged out user, I want to be able to view songs based on different categories.
+  - When I'm on the /songs page:
+    - I can view the trending, recommended, and/or search by filtered songs.
+      - So that I can see the songs I can review and add to my playlist.
+
+## Updating Song Reviews
+
+- As a logged in user, I want to be able to edit a review I've created.
+  - When I'm on the /songs/:songId page:
+    - I can click "Edit" to make a permanent change to my song reviews that I posted.
+      - So that I can fix any errors I made in my review I wrote.
+
+## Delete Song Reviews
+
+- As a logged in user, I want to be able to delete a review I've created.
+  - When I'm on the /songs/:songId page:
+    - I can click "DELETE" to get rid of my song review that I posted.
+      - So that I can destroy my song review I posted.
