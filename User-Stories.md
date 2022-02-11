@@ -85,21 +85,67 @@
 
 ### View Likes
 
-- 
-  - 
-    - 
-      - 
+- As a logged in or logged out user, I want to be able to view likes on the various songs 
+  - When I'm on the /songs/:id & /songs pages:
+    - I can view the various likes associated with the song
+      - So that I can see how other people liked a song
 
 ### Destroy Likes
 
-- 
-  - 
-    - 
-      - 
+- As a logged in user, I want to be able to delete/destroy likes for the songs I have liked previously (I should not be able to delete likes for songs I have not liked)
+  - When I'm on the /songs/:id page & /songs pages:
+    - I can click the like button and it will remove my previous like
+      - This way if I grow to no longer enjoy a song, I can remove that
 
 ### Create Likes
 
-- 
-  - 
-    - 
-      - 
+- As a logged in user, I want to be able to post likes for the songs that I enjoy
+  - When I'm on the /songs/:id & /songs pages:
+    - I can click the like button and it will add a like to the song
+      - This way I can show off that I like this particular song and the world should take notice 
+
+## Playlists Default (listen status)
+
+### View Songs in Default playlists (Listened Status)
+- As a logged in user, I want to track whether or not I have listened to a song or will listen
+  - When I'm on the "/" page or any sidebar page
+    - I can view the songs I have listened to or want to listen to 
+      -  This way I can track my potential next songs I may want to add to a playlist, add a like, or review
+
+### Post Songs to Default playlists (Listened Status)
+- As a logged in user, I want to post whether or not I have listened to a song or will listen
+  - When I'm on the "/" page or any sidebar page
+    - I can click a button on the songs I have listened to or want to listen to 
+      -  This way I can update my potential next songs I may want to add to a playlist, add a like, or review
+
+### Delete Songs Default playlists (Listened Status)
+- As a logged in user, I want to delete whether or not I have listened to a song or will listen
+  - When I'm on the "/" page or any sidebar page
+    - I can click a button on the songs I have listened to or no longer want to listen to 
+      -  This way I can update my potential next songs I may want to remove a song no longer considered for a playlist, add a like, or review
+
+## Playlists Custom (user fully controlled)
+
+### View Custom playlists 
+- As a logged in user, I can find playlists that compliment a style of music I'm seeking
+  - When I'm on the "/users/:id" page
+    - I can view the songs that I have added to my playlist or others have added to their playlist
+      -  This way I can learn about songs that others recommend
+
+### Create Custom playlists 
+- As a logged in user, I can create playlists that compliment a style of music I'm seeking
+  - When I'm on the "/users/:id" & /songs pages
+    - I can create a playlist with songs and post this for the public to see
+      -  This way I can show off my brand of music 
+
+### Update Custom playlists 
+- As a logged in user, I can update my own created playlists to keep the lists with the times
+  - When I'm on the "/users/:id" & /songs pages
+    - I can update a playlist with songs and post this for the public to see
+      -  This way I can show off my brand of music 
+
+### DELETE Custom playlists 
+- As a logged in user, I can delete my own created playlists I no longer wish the public to see
+  - When I'm on the "/users/:id" page:
+    - I can delete a playlist 
+      -  This way I can remove a playlist I no longer feel is valuable
