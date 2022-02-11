@@ -80,3 +80,26 @@
   - When I'm on the /songs page:
     - I can view the trending, recommended, and/or search by filtered songs.
       - So that I can see the songs I can review and add to my playlist.
+
+## Likes
+
+### View Likes
+
+- 
+  - 
+    - 
+      - 
+
+### Destroy Likes
+
+- 
+  - 
+    - 
+      - 
+
+### Create Likes
+
+- 
+  - 
+    - 
+      - 
