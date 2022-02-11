@@ -58,13 +58,6 @@
     - I can view the five most recently posted song reviews
       - So that I can read and interact with the thoughts of my peers.
 
-### Viewing Songs
-
-- As a logged in or logged out user, I want to be able to view songs based on different categories.
-  - When I'm on the /songs page:
-    - I can view the trending, recommended, and/or search by filtered songs.
-      - So that I can see the songs I can review and add to my playlist.
-
 ### Updating Song Reviews
 
 - As a logged in user, I want to be able to edit a review I've created.
@@ -78,3 +71,12 @@
   - When I'm on the /songs/:songId page:
     - I can click "DELETE" to get rid of my song review that I posted.
       - So that I can destroy my song review I posted.
+
+## Songs
+
+### Viewing Songs
+
+- As a logged in or logged out user, I want to be able to view songs based on different categories.
+  - When I'm on the /songs page:
+    - I can view the trending, recommended, and/or search by filtered songs.
+      - So that I can see the songs I can review and add to my playlist.
