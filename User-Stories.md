@@ -116,9 +116,9 @@
 - As a logged in user, I want to post whether or not I have listened to an album or will listen
   - When I'm on the "/" page or any sidebar page
     - I can click a button on the albums I have listened to or want to listen to 
-      -  This way I can update my potential next albums I may want to add to a playlist, add a like, or review
+      -  This way I can update my potential next albums I may want to add to a library, add a like, or review
 
-### Delete Albums Default playlists (Listened Status)
+### Delete Albums Default Library (Listened Status)
 - As a logged in user, I want to delete whether or not I have listened to an album or will listen
   - When I'm on the "/" page or any sidebar page
     - I can click a button on the albums I have listened to or no longer want to listen to 
@@ -126,26 +126,26 @@
 
 ## Libraries Custom (user fully controlled)
 
-### View Custom playlists 
-- As a logged in user, I can find playlists that compliment a style of music I'm seeking
+### View Custom Libraries 
+- As a logged in user, I can find libraries that compliment a style of music I'm seeking
   - When I'm on the "/users/:id" page
-    - I can view the songs that I have added to my playlist or others have added to their playlist
-      -  This way I can learn about songs that others recommend
+    - I can view the albums that I have added to my library or others have added to their libraries
+      -  This way I can learn about albums that others recommend
 
-### Create Custom playlists 
-- As a logged in user, I can create playlists that compliment a style of music I'm seeking
-  - When I'm on the "/users/:id" & /songs pages
-    - I can create a playlist with songs and post this for the public to see
+### Create Custom Libraries 
+- As a logged in user, I can create libraries that compliment a style of music I'm seeking
+  - When I'm on the "/users/:id" & /albums pages
+    - I can create a library with albums and post this for the public to see
       -  This way I can show off my brand of music 
 
-### Update Custom playlists 
-- As a logged in user, I can update my own created playlists to keep the lists with the times
-  - When I'm on the "/users/:id" & /songs pages
-    - I can update a playlist with songs and post this for the public to see
+### Update Custom Libraries 
+- As a logged in user, I can update my own created libraries to keep the lists with the times
+  - When I'm on the "/users/:id" & /albums pages
+    - I can update a library with albums and post this for the public to see
       -  This way I can show off my brand of music 
 
-### DELETE Custom playlists 
-- As a logged in user, I can delete my own created playlists I no longer wish the public to see
+### DELETE Custom Libraries 
+- As a logged in user, I can delete my own created libraries I no longer wish the public to see
   - When I'm on the "/users/:id" page:
-    - I can delete a playlist 
-      -  This way I can remove a playlist I no longer feel is valuable
+    - I can delete a library 
+      -  This way I can remove a library I no longer feel is valuable
