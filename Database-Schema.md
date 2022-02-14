@@ -1,3 +1,3 @@
 
-<img width="1209" alt="Screen Shot 2022-02-11 at 11 46 03 AM" src="https://user-images.githubusercontent.com/93616191/153642894-24cdfc80-6516-4556-9a01-dce087ee4783.png">
+![Data Schema](https://user-images.githubusercontent.com/93616191/153948752-0f6728a5-cb5c-4f86-a799-9a86d32306a5.png)
 
