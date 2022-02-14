@@ -21,26 +21,26 @@ This page displays a signup form
 This page displays the ten most recent reviewed songs as well as a navigation bar with login/signup buttons. Logged in users can like a song.
 
  - `GET /`
- - `POST /songs/:songId/likes`
- - `DELETE /songs/:songId/likes`
+ - `POST /albums/:albumId/likes`
+ - `DELETE /albums/:albumId/likes`
 
-## `/songs`
+## `/albums`
 
 This page displays the list of songs available for me as well as the ability to add/remove my own like and if I listened to or want to listen to a specific song. 
  - `GET /`
- - `POST /songs/:songId/likes`
- - `DELETE /songs/:songId/likes`
- - `POST /playlist/:playlistId`
- - `DELETE /playlist/:playlistId`
+ - `POST /albums/:albumId/likes`
+ - `DELETE /albums/:albumId/likes`
+ - `POST /library/:libraryId`
+ - `DELETE /library/:libraryId`
 
-## `/songs/:songId`
+## `/albums/:albumId`
 
 This page displays a song with listed reviews as well as the functionality to add reviews, likes, or to custom playlists.
  - `GET /`
- - `POST /songs/:songId/likes`
- - `DELETE /songs/:songId/likes`
- - `POST /playlist/:playlistId`
- - `DELETE /playlist/:playlistId`
+ - `POST /albums/:albumId/likes`
+ - `DELETE /albums/:albumId/likes`
+ - `POST /library/:libraryId`
+ - `DELETE /library/:libraryId`
  - `POST /reviews/:reviewId`
  - `PUT /reviews/:reviewId`
  - `DELETE /reviews/:reviewId`
@@ -49,16 +49,16 @@ This page displays a song with listed reviews as well as the functionality to ad
 
 This page displays the songs I have recently liked, songs that I want to listen to, and my custom playlists.
  - `GET /`
- - `POST /songs/:songId/likes`
- - `DELETE /songs/:songId/likes`
- - `CREATE /playlist/:playlistId`
- - `PUT /playlist/:playlistId`
- - `DELETE /playlist/:playlistId`
+ - `POST /albums/:albumId/likes`
+ - `DELETE /albums/:albumId/likes`
+ - `CREATE /library/:libraryId`
+ - `PUT /library/:libraryId`
+ - `DELETE /library/:libraryId`
 
 ## `/users/:Id` (other user profile)
 
 This page displays the songs they have recently liked and their custom playlists.
  - `GET /`
- - `POST /songs/:songId/likes`
- - `DELETE /songs/:songId/likes`
+ - `POST /albums/:albumId/likes`
+ - `DELETE /albums/:albumId/likes`
 
