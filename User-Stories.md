@@ -42,89 +42,89 @@
     - I can log out of my account and be redirected to the home page displaying recently reviewed songs.
         - So that I can easily log out to keep my information secure.
 
-## Song Reviews
+## Album Reviews
 
-### Create Song Reviews
+### Create Album Reviews
 
-- As a logged in, I want to be able to post song reviews.
-  - When I'm on the /songs/:songId page:
+- As a logged in, I want to be able to post album reviews.
+  - When I'm on the /albums/:albumId page:
     - I can write and submit a new review.
       - So that I can share my thoughts with others.
 
-### Viewing Song Reviews
+### Viewing Album Reviews
 
-- As a logged in or logged out user, I want to be able to view the most recent reviews of a particular song.
-  - When I'm on the /songs/:songId page:
-    - I can view the five most recently posted song reviews
+- As a logged in or logged out user, I want to be able to view the most recent reviews of a particular album.
+  - When I'm on the /albums/:albumId page:
+    - I can view the five most recently posted album reviews
       - So that I can read and interact with the thoughts of my peers.
 
 ### Updating Song Reviews
 
 - As a logged in user, I want to be able to edit a review I've created.
-  - When I'm on the /songs/:songId page:
-    - I can click "Edit" to make a permanent change to my song reviews that I posted.
+  - When I'm on the /albums/:albumId page:
+    - I can click "Edit" to make a permanent change to my album reviews that I posted.
       - So that I can fix any errors I made in my review I wrote.
 
-### Delete Song Reviews
+### Delete Album Reviews
 
 - As a logged in user, I want to be able to delete a review I've created.
-  - When I'm on the /songs/:songId page:
-    - I can click "DELETE" to get rid of my song review that I posted.
-      - So that I can destroy my song review I posted.
+  - When I'm on the /albums/:albumId page:
+    - I can click "DELETE" to get rid of my album review that I posted.
+      - So that I can destroy my album review I posted.
 
-## Songs
+## Albums
 
-### Viewing Songs
+### Viewing Albums
 
-- As a logged in or logged out user, I want to be able to view songs based on different categories.
-  - When I'm on the /songs page:
-    - I can view the trending, recommended, and/or search by filtered songs.
-      - So that I can see the songs I can review and add to my playlist.
+- As a logged in or logged out user, I want to be able to view albums based on different categories.
+  - When I'm on the /albums page:
+    - I can view the trending, recommended, and/or search by filtered albums.
+      - So that I can see the albums I can review and add to my albumLibrary.
 
 ## Likes
 
 ### View Likes
 
-- As a logged in or logged out user, I want to be able to view likes on the various songs 
-  - When I'm on the /songs/:id & /songs pages:
-    - I can view the various likes associated with the song
-      - So that I can see how other people liked a song
+- As a logged in or logged out user, I want to be able to view likes on the various albums. 
+  - When I'm on the /albums/:id & /albums pages:
+    - I can view the various likes associated with the album
+      - So that I can see how other people liked an album
 
 ### Destroy Likes
 
-- As a logged in user, I want to be able to delete/destroy likes for the songs I have liked previously (I should not be able to delete likes for songs I have not liked)
-  - When I'm on the /songs/:id page & /songs pages:
+- As a logged in user, I want to be able to delete/destroy likes for the albums I have liked previously (I should not be able to delete likes for albums I have not liked)
+  - When I'm on the /albums/:id page & /albums pages:
     - I can click the like button and it will remove my previous like
-      - This way if I grow to no longer enjoy a song, I can remove that
+      - This way if I grow to no longer enjoy a album, I can remove that
 
 ### Create Likes
 
-- As a logged in user, I want to be able to post likes for the songs that I enjoy
-  - When I'm on the /songs/:id & /songs pages:
-    - I can click the like button and it will add a like to the song
-      - This way I can show off that I like this particular song and the world should take notice 
+- As a logged in user, I want to be able to post likes for the albums that I enjoy
+  - When I'm on the /albums/:id & /albums pages:
+    - I can click the like button and it will add a like to the album
+      - This way I can show off that I like this particular album and the world should take notice 
 
-## Playlists Default (listen status)
+## Library Default (listen status)
 
-### View Songs in Default playlists (Listened Status)
-- As a logged in user, I want to track whether or not I have listened to a song or will listen
+### View Albums in Default Library (Listened Status)
+- As a logged in user, I want to track whether or not I have listened to an album or will listen
   - When I'm on the "/" page or any sidebar page
-    - I can view the songs I have listened to or want to listen to 
-      -  This way I can track my potential next songs I may want to add to a playlist, add a like, or review
+    - I can view the albums I have listened to or want to listen to 
+      -  This way I can track my potential next albums I may want to add to a library, add a like, or review
 
-### Post Songs to Default playlists (Listened Status)
-- As a logged in user, I want to post whether or not I have listened to a song or will listen
+### Post Albums to Default Library (Listened Status)
+- As a logged in user, I want to post whether or not I have listened to an album or will listen
   - When I'm on the "/" page or any sidebar page
-    - I can click a button on the songs I have listened to or want to listen to 
-      -  This way I can update my potential next songs I may want to add to a playlist, add a like, or review
+    - I can click a button on the albums I have listened to or want to listen to 
+      -  This way I can update my potential next albums I may want to add to a playlist, add a like, or review
 
-### Delete Songs Default playlists (Listened Status)
-- As a logged in user, I want to delete whether or not I have listened to a song or will listen
+### Delete Albums Default playlists (Listened Status)
+- As a logged in user, I want to delete whether or not I have listened to an album or will listen
   - When I'm on the "/" page or any sidebar page
-    - I can click a button on the songs I have listened to or no longer want to listen to 
-      -  This way I can update my potential next songs I may want to remove a song no longer considered for a playlist, add a like, or review
+    - I can click a button on the albums I have listened to or no longer want to listen to 
+      -  This way I can update my potential next albums I may want to remove an album no longer considered for a library, add a like, or review
 
-## Playlists Custom (user fully controlled)
+## Libraries Custom (user fully controlled)
 
 ### View Custom playlists 
 - As a logged in user, I can find playlists that compliment a style of music I'm seeking
