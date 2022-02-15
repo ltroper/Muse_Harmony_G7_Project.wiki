@@ -72,9 +72,9 @@
     - I can click "DELETE" to get rid of my album review that I posted.
       - So that I can destroy my album review I posted.
 
-## Album
+## Album list
 
-### Album library
+### list of albums on the site
 
 - As a logged in or logged out user, I want to be able to view albums based on different categories.
   - When I'm on the /albums page:
