@@ -26,7 +26,7 @@ This page displays the ten most recent reviewed songs as well as a navigation ba
 
 ## `/albums`
 
-This page displays the list of songs available for me as well as the ability to add/remove my own like and if I listened to or want to listen to a specific song. 
+This page displays the list of albums available for me as well as the ability to add/remove my own like and if I listened to or want to listen to a specific album. 
  - `GET /`
  - `POST /albums/:albumId/likes`
  - `DELETE /albums/:albumId/likes`
@@ -35,7 +35,7 @@ This page displays the list of songs available for me as well as the ability to 
 
 ## `/albums/:albumId`
 
-This page displays a song with listed reviews as well as the functionality to add reviews, likes, or to custom playlists.
+This page displays an album with listed reviews as well as the functionality to add reviews, likes, or to custom playlists.
  - `GET /`
  - `POST /albums/:albumId/likes`
  - `DELETE /albums/:albumId/likes`
@@ -47,7 +47,7 @@ This page displays a song with listed reviews as well as the functionality to ad
 
 ## `/users/:Id` (logged in user profile)
 
-This page displays the songs I have recently liked, songs that I want to listen to, and my custom playlists.
+This page displays the albums I have recently liked, albums that I want to listen to, and my custom playlists.
  - `GET /`
  - `POST /albums/:albumId/likes`
  - `DELETE /albums/:albumId/likes`
