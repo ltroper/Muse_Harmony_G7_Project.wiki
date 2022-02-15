@@ -1,13 +1,13 @@
 # API Documentation
 
-## song likes
+## album likes
 
- - A logged in user could see the number of likes on a song dynamically update
- - `POST /songs/:songId/likes`
- - `DELETE /songs/:songId/likes`
+ - A logged in user could see the number of likes on a album dynamically update
+ - `POST /album/:albumId/likes`
+ - `DELETE /album/:albumId/likes`
 
 
-## song reviews
+## album reviews
 
  - A logged in user could see the review page dynamically update
   - `POST /reviews/:reviewId`
